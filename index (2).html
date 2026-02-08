@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>লাইব্রেরি ম্যানেজমেন্ট</h1>
+        <form id="book-form">
+            <input type="text" id="title" placeholder="বইয়ের নাম" required>
+            <input type="text" id="author" placeholder="লেখকের নাম" required>
+            <input type="text" id="isbn" placeholder="বইয়ের আইডি/ISBN" required>
+            <button type="submit" class="add-btn">বই যোগ করুন</button>
+        </form>
+
+        <table class="book-table">
+            <thead>
+                <tr>
+                    <th>বইয়ের নাম</th>
+                    <th>লেখক</th>
+                    <th>আইডি</th>
+                    <th>অ্যাকশন</th>
+                </tr>
+            </thead>
+            <tbody id="book-list">
+                </tbody>
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
